@@ -114,8 +114,8 @@ def rewrite_links(page, home, privacy):
         page = page.replace(f'{attr}="css/', f'{attr}="/css/')
         page = page.replace(f'{attr}="js/', f'{attr}="/js/')
     page = page.replace(
-        'href="https://auralab-dev.lovable.app/auth"',
-        'href="https://auralab-dev.lovable.app/auth" rel="noopener noreferrer" referrerpolicy="no-referrer"',
+        'href="https://platform.auralab.ro/auth"',
+        'href="https://platform.auralab.ro/auth" rel="noopener noreferrer" referrerpolicy="no-referrer"',
     )
     return page
 
